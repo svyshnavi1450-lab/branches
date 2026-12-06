@@ -15,7 +15,12 @@ public class Main {
         System.out.println("Subtraction: " + (a - b));
         System.out.println("Multiplication: " + (a * b));
         System.out.println("Division: " + (a / b));
-
-        sc.close();
+    if(b!=0){
+        System.out.println("Modulus: " + (a % b));
+    }    
+    else{
+        System.out.println("Modulus: Division by zero is not allowed.");
+    }     
+    sc.close();
     }
 }
